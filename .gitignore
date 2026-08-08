@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Optuna databases
+*.db
+
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
